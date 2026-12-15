@@ -8,7 +8,7 @@
 window.AIV = window.AIV || {};
 
 AIV.config = {
-  versie: "0.25 (concept)",
+  versie: "0.26 (concept)",
 
   instelling: {
     naam: "ROC van Amsterdam – Flevoland",
@@ -205,8 +205,8 @@ AIV.config = {
   ],
 
   masteringStatus: [
-    { id: "voorwaarde", label: "Voorwaarde (go/no-go)", help: "Telt niet mee in het cijfer. Wordt de beheersing niet aangetoond, dan wordt het product niet beoordeeld." },
     { id: "beoordeling", label: "Telt mee in de beoordeling", help: "Wijziging van de beoordeling van een ingekocht instrument: akkoord van de leverancier nodig." },
+    { id: "voorwaarde", label: "Telt niet mee: voorwaarde (go/no-go)", help: "Telt niet mee in het cijfer. Wordt de beheersing niet aangetoond, dan wordt het product niet beoordeeld." },
   ],
 
   // Bestaande borging: zo staat het al in het instrument, dus geen akkoord van de leverancier nodig

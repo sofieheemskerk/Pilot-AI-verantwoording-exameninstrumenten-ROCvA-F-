@@ -43,7 +43,7 @@ Er is geen build-stap. Lokaal openen kan ook: dubbelklik op `index.html`.
 
 ## Nieuwe versie publiceren
 
-In `index.html` staat achter elk css- en js-bestand een versienummer (`?v=0.25`). Verhoog dat bij elke wijziging. Anders blijven browsers de oude bestanden uit hun cache gebruiken.
+In `index.html` staat achter elk css- en js-bestand een versienummer (`?v=0.26`). Verhoog dat bij elke wijziging. Anders blijven browsers de oude bestanden uit hun cache gebruiken.
 
 ## Structuur
 
@@ -79,7 +79,7 @@ De AI-check is van eduapp en mag alleen in de huidige vorm en met bronvermelding
 
 ## Status
 
-Versie 0.25, concept.
+Versie 0.26, concept.
 
 Belangrijkste wijzigingen sinds 0.11:
 - Gegevens: keuzelijst ‘Verantwoordelijke DEC’ en vaste lijst leveranciers.
