@@ -1,0 +1,43 @@
+/* Fictief voorbeeld om de tool te verkennen. Geen echte opleiding of examen. */
+window.AIV = window.AIV || {};
+AIV.voorbeeld = {
+  meta: {
+    instrument: "Proeve zorgplan en uitvoering (voorbeeld)",
+    code: "VB-B1K1",
+    onderdeel: "Zorgplan opstellen (B1-K1-W1)",
+    opleiding: "Verzorgende-IG — fictief voorbeeld",
+    dec: "DEC Zorg en Welzijn",
+    leverancier: "Consortium Beroepsonderwijs",
+    versie: "2026-1",
+    cohort: "2026",
+    datum: "2026-11-19",
+    opsteller: "J. Jansen, examenvaststeller",
+  },
+  leverancier: { positie: "geen" },
+  type: "product",
+  aantonen: "Zelfstandig een zorgplan opstellen dat past bij de situatie, wensen en gezondheidsrisico's van de cliënt, en de keuzes daarin onderbouwen.",
+  check: { output: "rood", context: "oranje", proces: "rood", setting: "rood", veilig: "rood" },
+  toezicht: "",
+  validiteit: "deels",
+  validiteitAI: "Een plausibel zorgplan schrijven, inclusief doelen en interventies op basis van algemene kennis.",
+  validiteitZelf: "Het afstemmen op déze cliënt, en het onderbouwen en bijstellen van keuzes. Dat deel moet zichtbaar worden in het masteringsgesprek.",
+  aiBeroep: "deels",
+  besluit: { keuze: "toegestaan" },
+  m: {
+    hulpmiddel: "informatie zoeken, een opzet verkennen en je tekst verbeteren",
+    zelfDoen: "de gesprekken met de cliënt voeren, de situatie en wensen van de cliënt analyseren, de doelen en keuzes in het zorgplan bepalen, en die keuzes zelf kunnen toelichten en bijstellen",
+    aiTool: "Microsoft Copilot met schoolaccount",
+    verantwoording: ["Verklaring in het examenproduct", "AI-logboek of promptoverzicht"],
+    borging: ["mastering", "scenario", "verificatie"],
+    masteringStatus: "voorwaarde",
+    communicatieVia: ["Oplegger bij de examenopdracht", "Toelichting in de les vóór de start"],
+    examinator: "Vraag in het masteringsgesprek naar een concreet moment met de cliënt dat in het zorgplan terugkomt, en hoe de student daarop reageerde. Stel daarna een scenariovraag: de situatie van de cliënt verandert, hoe pas je het plan aan? Bel bij twijfel de praktijkbegeleider.",
+    leverancierVraag: "Mag een masteringsgesprek als voorwaarde worden toegevoegd zonder de beoordeling te wijzigen?",
+    impact: "nee",
+  },
+  uitv: {
+    apparaat: "byod",
+    aandacht: "Examinatoren hebben circa 20 minuten per student nodig voor het masteringsgesprek. Cliëntgegevens anonimiseren vóór gebruik in AI.",
+  },
+  vaststelling: { status: "concept", door: "" },
+};
