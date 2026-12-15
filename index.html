@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AI-verantwoording exameninstrumenten</title>
+  <meta name="description" content="Hulpmiddel voor domeinexamencommissies om per exameninstrument te bepalen en te verantwoorden of generatieve AI is toegestaan.">
+  <link rel="stylesheet" href="css/style.css?v=0.25">
+</head>
+<body>
+  <div id="app">
+    <header class="topbar">
+      <div class="brand">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <div>
+          <div class="brand-title">AI-verantwoording exameninstrumenten</div>
+          <div class="brand-sub" id="brand-sub"></div>
+        </div>
+      </div>
+      <div class="topbar-actions">
+        <span class="save-state" id="save-state" aria-live="polite"></span>
+        <button type="button" class="btn btn-ghost" data-action="nieuw">Nieuw</button>
+        <button type="button" class="btn btn-ghost" data-action="open">Openen</button>
+        <button type="button" class="btn btn-ghost" data-action="download">Opslaan</button>
+      </div>
+    </header>
+
+    <div class="intro">
+      <div class="intro-inner">
+        <p><strong>AI is toegestaan, tenzij.</strong> Loop per exameninstrument (of onderdeel) drie blokken door: <em>beslissen</em> of het uitgangspunt kan gelden, <em>borgen</em> hoe, en <em>vastleggen</em> in een oplegger en actielijst. Alles blijft in je eigen browser.</p>
+        <button type="button" class="btn btn-sm" data-action="voorbeeld">Bekijk een voorbeeld</button>
+      </div>
+    </div>
+
+    <div class="layout">
+      <main id="form" class="form"></main>
+      <aside id="panel" class="panel" aria-label="Voortgang en advies"></aside>
+    </div>
+  </div>
+
+  <div class="preview-bar">
+    <span>Voorbeeld van het rapport</span>
+    <span>
+      <button type="button" class="btn" data-action="preview-sluit">← Terug</button>
+      <button type="button" class="btn btn-primary" data-action="print">PDF maken</button>
+    </span>
+  </div>
+  <div id="rapport"></div>
+
+  <input type="file" id="file-input" accept=".json,application/json" hidden>
+
+  <script src="js/config.js?v=0.25"></script>
+  <script src="js/logic.js?v=0.25"></script>
+  <script src="js/voorbeeld.js?v=0.25"></script>
+  <script src="js/report.js?v=0.25"></script>
+  <script src="js/app.js?v=0.25"></script>
+</body>
+</html>
